@@ -3,5 +3,40 @@ dist
 .DS_Store
 .env
 
+# Ignore local AI/agent tool folders and temporary outputs
+.agent/
+.agents/
+.claude/
+.cline/
+.codebuddy/
+.codex/
+.commandcode/
+.continue/
+.crush/
+.cursor/
+.factory/
+.github/
+.gemini/
+.goose/
+.junie/
+.kilocode/
+.kiro/
+.kode/
+.mcpjam/
+.mux/
+.neovate/
+.opencode/
+.openhands/
+.pi/
+.pochi/
+.qoder/
+.qwen/
+.roo/
+.trae/
+.windsurf/
+.zencoder/
+prompts.md
+out.mp4
+
 # Ignore the output video from Git but not videos you import into src/.
 out
